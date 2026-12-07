@@ -58,7 +58,6 @@ YYYY년 MM월 DD일 → YYYY년 MM월 DD일
 | --- | --- | --- |
 | 카카오 로그인 기능 개발 | YYYY년 MM월 DD일 → YYYY년 MM월 DD일 | 박윤혁, 박재석, 이준혁 |
 | 화면 설계서 기반 프론트 개발 | YYYY년 MM월 DD일 → YYYY년 MM월 DD일 | 박윤혁, 박재석, 이준혁 |
-| 여행 일정 계획 기능 개발 | YYYY년 MM월 DD일 → YYYY년 MM월 DD일 | 박윤혁, 박재석, 이준혁 |
 
 ---
 
